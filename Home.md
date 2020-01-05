@@ -6,4 +6,13 @@ The Trace platform is a comment board with a new presentation, but that's not al
 * Fully featured comments.
 * Supplementary audio overlays.
 
-These three technologies will then be tweaked to be used to build services in a number of other domains, most notably in the educational space.
+These three technologies will then be tweaked to be used to build services/platforms in a number of other domains, most notably in the educational space.
+
+## Planned Platforms
+* Media reviews
+* Essay proofreading
+* Readsharing
+* Note taking
+* Portfolio
+* Mini courses
+* Debates
